@@ -1,7 +1,8 @@
 There is an alternative way to let user enters a text prior to do next steps is parameterized. However, the textbox ( or other controls) always is visible is not a good choice.
 The following code snippet show how to do it with a Popup window Param action.
-`
-        private void Action_CustomizePopupWindowParams(object sender, CustomizePopupWindowParamsEventArgs e)
+
+
+`private void Action_CustomizePopupWindowParams(object sender, CustomizePopupWindowParamsEventArgs e)
         {
             var os = Application.CreateObjectSpace(typeof(SimpleInfo));
             var soHoaDon = os.CreateObject<SimpleInfo>();
