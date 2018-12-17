@@ -14,7 +14,7 @@ The following code snippet show how to do it with a Popup window Param action.
             e.DialogController.SaveOnAccept = false;
         }
 
-        private void Action_Huy_Execute(object sender, PopupWindowShowActionExecuteEventArgs e)
+        private void Action_Execute(object sender, PopupWindowShowActionExecuteEventArgs e)
         {
             var simpleInfo = e.PopupWindowViewCurrentObject as SimpleInfo;
             doSomeThing(simpleInfo.Message);
