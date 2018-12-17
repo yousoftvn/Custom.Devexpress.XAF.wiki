@@ -9,15 +9,15 @@ The following code snippet show how to do it with a Popup window Param action.
         private void Action_CustomizePopupWindowParams(object sender, CustomizePopupWindowParamsEventArgs e)
         {
             var os = Application.CreateObjectSpace(typeof(SimpleInfo));
-            var soHoaDon = os.CreateObject<SimpleInfo>();
-            e.SetDetailView(os, soHoaDon);
+            var simpleInfoObject = os.CreateObject<SimpleInfo>();
+            e.SetDetailView(os, simpleInfoObject);
             e.DialogController.SaveOnAccept = false;
         }
 
         private void Action_Huy_Execute(object sender, PopupWindowShowActionExecuteEventArgs e)
         {
             var simpleInfo = e.PopupWindowViewCurrentObject as SimpleInfo;
-            soHoaDon.Huy(simpleInfo.Message);
+            doSomeThing(simpleInfo.Message);
             ...
             ObjectSpace.CommitChanges();
             View.ReloadAndRefresh();
