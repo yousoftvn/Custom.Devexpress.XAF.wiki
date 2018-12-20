@@ -1,0 +1,2 @@
+In devexpress XAF, there are a huge of actions in modules. In order to avoid unexpected Error. We should follow the following naming convention:
+<TargetType>_<ActionName>. such as: Transaction_CommitAction
